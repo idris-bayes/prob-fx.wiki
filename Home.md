@@ -11,8 +11,8 @@ ipkg = "wasabaye.ipkg"
 3. Run `pack update-db`
 -----------
 
-1. You can install pack-admin (via pack install-app pack-admin). 
-2. Next, add the git repos plus branch to use to file $HOME/.pack/db/HEAD.toml. 
+1. You can install pack-admin (via `pack install-app pack-admin`). 
+2. Next, add the git repos plus branch to use to file `$HOME/.pack/db/HEAD.toml`. 
 E.g. 
 ```
 [db.distributions]
