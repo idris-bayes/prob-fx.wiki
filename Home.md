@@ -1,11 +1,11 @@
-I found it easiest to
+Manually
 1. Edit `~/.pack/user/pack.toml`
 2. Add 
 ```
 [custom.all.wasabaye]
 type = "github"
 url = "https://github.com/idris-bayes/wasabaye"
-commit = "master"
+commit = "<specific-commit>"
 ipkg = "wasabaye.ipkg"
 ```
 3. Run `pack update-db`
