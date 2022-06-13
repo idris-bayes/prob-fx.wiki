@@ -23,4 +23,4 @@ ipkg        = "distributions.ipkg"
 packagePath = false
 ```
 
-3. You can now fetch the latest commits of all packages on the given branches with `pack-admin extract-from-head "$HOME/.pack/db/HEAD.toml"`. If you have added your packages to the list of autoinstall libraries in your pack.toml file, pack will automatically update these packages if necessary.
+3. You can now fetch the latest commits of all packages on the given branches with `pack-admin extract-from-head "$HOME/.pack/db/HEAD.toml"`. (If you have added your packages to the list of autoinstall libraries in your pack.toml file, pack will automatically update these packages if necessary. -- I (Min) didn't find this necessary, so maybe this point is orthogonal)
