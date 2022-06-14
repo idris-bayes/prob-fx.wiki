@@ -10,7 +10,7 @@ ipkg = "wasabaye.ipkg"
 ```
 3. Run `pack update-db`
 --------
-The new feature is available with today's nightly. Just update the DB with pack update-db, set the collection in your pack.toml to nightly-220614, and switch the $HOME/.pack/bin symlink with pack switch nightly-220614. You can use the following syntax (in your pack.toml) to use the latest commit of a specific branch in a repo (in this example, the branche's name is sys):
+The new feature is available with today's nightly. Just update the DB with `pack update-db`, set the collection in your `pack.toml` to `nightly-220614`, and switch the `$HOME/.pack/bin` symlink with `pack switch nightly-220614`. You can use the following syntax (in your `pack.toml`) to use the latest commit of a specific branch in a repo (in this example, the branche's name is `sys`):
 ```
 [custom.all.rio]
 type   = "github"
