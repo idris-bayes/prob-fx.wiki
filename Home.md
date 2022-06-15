@@ -1,6 +1,9 @@
 ## To do:
 - Explore indexed monad representation of `Model Ω X`.
-- Explore dependent pairs (Bool ** Ω) for conditional statements.
+- Explore dependent pairs `(Bool ** Ω)` for conditional statements.
+- Explore specifying different shapes for `Ω`, and ways of specifying data at points in the model 
+
+(something about instrinsic and extrinsic reasoning?)
 
 ## Pack
 
