@@ -1,3 +1,9 @@
+## To do:
+- Explore indexed monad representation of `Model Ω X`.
+- Explore dependent pairs (Bool ** Ω) for conditional statements.
+
+## Pack
+
 Manually
 1. Edit `~/.pack/user/pack.toml`
 2. Add 
@@ -9,6 +15,7 @@ commit = "<specific-commit>"
 ipkg = "wasabaye.ipkg"
 ```
 3. Run `pack update-db`
+Make sure idris2 is being run from `~/.pack/bin`, not from `~/.idris2`
 --------
 The new feature is available with today's nightly. Just update the DB with `pack update-db`, set the collection in your `pack.toml` to `nightly-220614`, and switch the `$HOME/.pack/bin` symlink with `pack switch nightly-220614`. You can use the following syntax (in your `pack.toml`) to use the latest commit of a specific branch in a repo (in this example, the branche's name is `sys`):
 ```
