@@ -1,14 +1,3 @@
-## To do:
-- Explore indexed monad representation of `Model Ω X`.
-- Explore dependent pairs `(Bool ** Ω)`, or perhaps just dependent types, for conditional statements.
-- Explore specifying different shapes for `Ω`, and ways of specifying data at points in the model 
-- Understand FreshList
-- Explore using the indexed free monad for an effect system
-- How do conditional branches of indexed monadic computations (where each branch is indexed differently) get resolved? 
-- What are the limitations of manually defining the `(>>=)` as a data constructor? (why is this not actually a monad) 
-- Can we use index programs by `Elem` constraints that accumulate when `bind`ing? (Meaning no order on the observables environment is enforced)
-
-(something about instrinsic and extrinsic reasoning?)
 
 ## Pack
 
